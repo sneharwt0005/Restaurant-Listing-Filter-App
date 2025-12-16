@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="head">
+        <button id="filter">Filters</button>
+        <button id="offers">Offers</button>
+        <button id="rating">Rating 4.5+</button>
+        <button id="Alchohol">Severs Alchohol</button>
+       <button id="open"> Open Now</button>
+    </div>
+
+    
+
+<!-- Popup Filter Box -->
+<div id="filterPopup">
+  <div class="popup-content">
+    <h2>Filter Restaurants</h2>
+    <label>
+      <input type="radio" id="rating4plus" name="filterOption" value="rating"> Sort by Rating 4+
+    </label>
+    <label>
+      <input type="radio" id="alcohol" name="filterOption" value="highLow"> High to Low(Price)
+    </label>
+    <label>
+      <input type="radio" id="openNow" name="filterOption" value="costLowHigh"> Cost:Low High
+    </label>
+    <label>
+      <input type="radio" id="offers" name="filterOption" value="distance"> Distance
+    </label>
+
+    <div class="popup-buttons">
+      <button id="applyFilter">Apply</button>
+      <button id="closeFilter">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Root for restaurant cards -->
+<div id="root"></div>
+
+<!-- insert all the card here -->
+    <div id="root"></div>
+    <script src="script.js"></script>
+</body>
+</html>
